@@ -1,0 +1,216 @@
+{
+  "week": [
+    {
+      "rows": 25000,
+      "model": "constant",
+      "accuracy": 0.55395,
+      "balanced_accuracy": 0.5,
+      "seconds": 0,
+      "auc": 0.5,
+      "cpu": 8,
+      "gb": 33.6
+    },
+    {
+      "rows": 25000,
+      "model": "lightgbm",
+      "accuracy": 0.71285,
+      "balanced_accuracy": 0.7106192557290929,
+      "seconds": 0.58673845300018,
+      "auc": 0.7528220580569428,
+      "cpu": 8,
+      "gb": 33.6
+    },
+    {
+      "rows": 25000,
+      "model": "tabpfn4",
+      "accuracy": 0.746,
+      "balanced_accuracy": 0.7480516945289002,
+      "seconds": 6.609821845000624,
+      "auc": 0.7800672983145704,
+      "cpu": 8,
+      "gb": 33.6
+    },
+    {
+      "rows": 100000,
+      "model": "constant",
+      "accuracy": 0.55395,
+      "balanced_accuracy": 0.5,
+      "seconds": 0,
+      "auc": 0.5,
+      "cpu": 8,
+      "gb": 33.6
+    },
+    {
+      "rows": 100000,
+      "model": "lightgbm",
+      "accuracy": 0.73705,
+      "balanced_accuracy": 0.7384122026118098,
+      "seconds": 0.964216530000158,
+      "auc": 0.7696938665690827,
+      "cpu": 8,
+      "gb": 33.6
+    },
+    {
+      "rows": 100000,
+      "model": "tabpfn4",
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.7527975072261043,
+      "seconds": 12.963820353000301,
+      "auc": 0.7840520605502711,
+      "cpu": 8,
+      "gb": 33.6
+    },
+    {
+      "rows": 399656,
+      "model": "constant",
+      "accuracy": 0.55395,
+      "balanced_accuracy": 0.5,
+      "seconds": 0,
+      "auc": 0.5,
+      "cpu": 8,
+      "gb": 33.6
+    },
+    {
+      "rows": 399656,
+      "model": "lightgbm",
+      "accuracy": 0.7449,
+      "balanced_accuracy": 0.7468514002103226,
+      "seconds": 2.6486469449992,
+      "auc": 0.7794170225373591,
+      "cpu": 8,
+      "gb": 33.6
+    },
+    {
+      "rows": 399656,
+      "model": "tabpfn4",
+      "accuracy": 0.7513,
+      "balanced_accuracy": 0.7543857481784503,
+      "seconds": 49.31364382799984,
+      "auc": 0.787560497208303,
+      "cpu": 8,
+      "gb": 33.6
+    }
+  ],
+  "month": [
+    {
+      "rows": 25000,
+      "model": "constant",
+      "accuracy": 0.5644,
+      "balanced_accuracy": 0.5,
+      "seconds": 0,
+      "auc": 0.5,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 25000,
+      "model": "lightgbm",
+      "accuracy": 0.726,
+      "balanced_accuracy": 0.7238924910466693,
+      "seconds": 0.7447217839999993,
+      "auc": 0.765179067224985,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 25000,
+      "model": "tabpfn4",
+      "accuracy": 0.7537,
+      "balanced_accuracy": 0.758346463149633,
+      "seconds": 3.892902001000003,
+      "auc": 0.790440632445517,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 100000,
+      "model": "constant",
+      "accuracy": 0.5644,
+      "balanced_accuracy": 0.5,
+      "seconds": 0,
+      "auc": 0.5,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 100000,
+      "model": "lightgbm",
+      "accuracy": 0.7469,
+      "balanced_accuracy": 0.7487337130079221,
+      "seconds": 1.5598023809999972,
+      "auc": 0.7827951481423995,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 100000,
+      "model": "tabpfn4",
+      "accuracy": 0.7565,
+      "balanced_accuracy": 0.7615604209090454,
+      "seconds": 5.9835550789999985,
+      "auc": 0.7972043131202496,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 500000,
+      "model": "constant",
+      "accuracy": 0.5644,
+      "balanced_accuracy": 0.5,
+      "seconds": 0,
+      "auc": 0.5,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 500000,
+      "model": "lightgbm",
+      "accuracy": 0.7554,
+      "balanced_accuracy": 0.7589356778922529,
+      "seconds": 5.354891743000003,
+      "auc": 0.7934612884368457,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 500000,
+      "model": "tabpfn4",
+      "accuracy": 0.75795,
+      "balanced_accuracy": 0.763002138191398,
+      "seconds": 27.032726701999998,
+      "auc": 0.8027204426196115,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 1736579,
+      "model": "constant",
+      "accuracy": 0.5644,
+      "balanced_accuracy": 0.5,
+      "seconds": 0,
+      "auc": 0.5,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 1736579,
+      "model": "lightgbm",
+      "accuracy": 0.75545,
+      "balanced_accuracy": 0.7593597937366058,
+      "seconds": 18.521540019000007,
+      "auc": 0.795714019991813,
+      "cpu": 4,
+      "gb": 16.8
+    },
+    {
+      "rows": 1736579,
+      "model": "tabpfn4",
+      "accuracy": 0.75955,
+      "balanced_accuracy": 0.7646291290587728,
+      "seconds": 100.794447373,
+      "auc": 0.80300233912477,
+      "cpu": 4,
+      "gb": 16.8
+    }
+  ]
+}

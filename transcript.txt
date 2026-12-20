@@ -1,0 +1,39 @@
+$ python run.py 
+week positives 8921 negatives 11079
+lightgbm     25000  missed 2766  false alarms 2977  cost 5743.0
+tabpfn4      25000  missed 2078  false alarms 3002  cost 5080.0
+lightgbm    100000  missed 2221  false alarms 3038  cost 5259.0
+tabpfn4     100000  missed 1974  false alarms 3026  cost 5000.0
+lightgbm    399656  missed 2097  false alarms 3005  cost 5102.0
+tabpfn4     399656  missed 1936  false alarms 3038  cost 4974.0
+Minimum cost (4973.999999999999, 'tabpfn4', 399656)
+month positives 8712 negatives 11288
+lightgbm     25000  missed 2548  false alarms 2932  cost 5480.0
+tabpfn4      25000  missed 1791  false alarms 3135  cost 4926.0
+lightgbm    100000  missed 2065  false alarms 2997  cost 5062.0
+tabpfn4     100000  missed 1735  false alarms 3135  cost 4870.0
+lightgbm    500000  missed 1861  false alarms 3031  cost 4892.0
+tabpfn4     500000  missed 1723  false alarms 3118  cost 4841.0
+lightgbm   1736579  missed 1832  false alarms 3059  cost 4891.0
+tabpfn4    1736579  missed 1707  false alarms 3102  cost 4809.0
+Minimum cost (4809.000000000001, 'tabpfn4', 1736579)
+
+$ python run.py --miss 0.1
+week positives 8921 negatives 11079
+lightgbm     25000  missed 2766  false alarms 2977  cost 3253.6
+tabpfn4      25000  missed 2078  false alarms 3002  cost 3209.8
+lightgbm    100000  missed 2221  false alarms 3038  cost 3260.1
+tabpfn4     100000  missed 1974  false alarms 3026  cost 3223.4
+lightgbm    399656  missed 2097  false alarms 3005  cost 3214.7
+tabpfn4     399656  missed 1936  false alarms 3038  cost 3231.6
+Minimum cost (3209.7999999999997, 'tabpfn4', 25000)
+month positives 8712 negatives 11288
+lightgbm     25000  missed 2548  false alarms 2932  cost 3186.8
+tabpfn4      25000  missed 1791  false alarms 3135  cost 3314.1
+lightgbm    100000  missed 2065  false alarms 2997  cost 3203.5
+tabpfn4     100000  missed 1735  false alarms 3135  cost 3308.5
+lightgbm    500000  missed 1861  false alarms 3031  cost 3217.1
+tabpfn4     500000  missed 1723  false alarms 3118  cost 3290.3
+lightgbm   1736579  missed 1832  false alarms 3059  cost 3242.2
+tabpfn4    1736579  missed 1707  false alarms 3102  cost 3272.7
+Minimum cost (3186.8, 'lightgbm', 25000)
