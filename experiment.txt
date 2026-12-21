@@ -1,0 +1,18 @@
+week positives 8921 negatives 11079
+lightgbm     25000  missed 2766  false alarms 2977  cost 8509.0
+tabpfn4      25000  missed 2078  false alarms 3002  cost 7158.0
+lightgbm    100000  missed 2221  false alarms 3038  cost 7480.0
+tabpfn4     100000  missed 1974  false alarms 3026  cost 6974.0
+lightgbm    399656  missed 2097  false alarms 3005  cost 7199.0
+tabpfn4     399656  missed 1936  false alarms 3038  cost 6910.0
+Minimum cost (6910.000000000001, 'tabpfn4', 399656)
+month positives 8712 negatives 11288
+lightgbm     25000  missed 2548  false alarms 2932  cost 8028.0
+tabpfn4      25000  missed 1791  false alarms 3135  cost 6717.0
+lightgbm    100000  missed 2065  false alarms 2997  cost 7127.0
+tabpfn4     100000  missed 1735  false alarms 3135  cost 6605.0
+lightgbm    500000  missed 1861  false alarms 3031  cost 6753.0
+tabpfn4     500000  missed 1723  false alarms 3118  cost 6564.0
+lightgbm   1736579  missed 1832  false alarms 3059  cost 6723.0
+tabpfn4    1736579  missed 1707  false alarms 3102  cost 6516.0
+Minimum cost (6516.000000000001, 'tabpfn4', 1736579)

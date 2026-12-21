@@ -69,3 +69,9 @@ python run.py --week "$SRC/results/scale_week.jsonl" --month "$SRC/results/scale
 Run `python check.py` from the repository root with Python 3.12. This checks the decision logic with bundled inputs without making model calls.
 
 The [interactive demo](https://himanshu748.github.io/tabpfn-workshop/missed/) is hosted in the shared gallery. This repository contains the standalone project extracted from [the original folder](https://github.com/himanshu748/tabpfn-workshop/tree/main/missed).
+
+## Run the scale sweep here
+
+`python experiment.py` checks the two archived sweeps and produces [this output](experiment.txt). The raw logs include client hardware, accuracy, elapsed time and usage for every scale. They come from the linked Scale Atlas experiment.
+
+For a new sweep, install `pandas pyarrow numpy scikit-learn psutil lightgbm tabpfn-client==0.11.6` in an isolated environment. Set TABPFN_TOKEN privately. Run `python experiment.py --quote` to download and prepare the public TLC data and estimate usage. Only if you intend to upload the features and spend credits, use `python experiment.py --live-cap N`. Replace N with a positive per-call estimate ceiling. Seven calls can be made. This ceiling is neither a total budget nor a billing guarantee. Fresh logs go in a separate taxi directory. Missing scale points block the decision.
